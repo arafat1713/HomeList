@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimal rounded checklist card -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,26 L74,26 C78.4,26 82,29.6 82,34 L82,76 C82,80.4 78.4,84 74,84 L34,84 C29.6,84 26,80.4 26,76 L26,34 C26,29.6 29.6,26 34,26 Z" />
+    <!-- Top checkmark in forest teal -->
+    <path
+        android:strokeColor="#2B7A62"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M36,44 L41,49 L50,39" />
+    <path
+        android:strokeColor="#1F2421"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M56,44 L72,44" />
+    <!-- Second row in warm terracotta -->
+    <path
+        android:fillColor="#C86446"
+        android:pathData="M43,60 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path
+        android:strokeColor="#6B706C"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M56,60 L72,60" />
+    <!-- Third row subtle -->
+    <path
+        android:fillColor="#D4CFC7"
+        android:pathData="M43,72 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+    <path
+        android:strokeColor="#D4CFC7"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M56,72 L68,72" />
+</vector>
